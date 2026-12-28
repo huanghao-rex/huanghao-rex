@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 212" width="1200" height="212" role="img" aria-label="黄昊 Rex — 独立构建者与作者">
+  <defs>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#16181D" fill-opacity="0.045"/>
+    </pattern>
+    <style>
+      .zh { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="210" rx="12" fill="#FAF8F4" stroke="#DFDCD4" stroke-width="1.2"/>
+  <rect x="820" y="2" width="378" height="208" rx="11" fill="url(#dots-light)"/>
+
+  <!-- Left seal accent rule -->
+  <rect x="32" y="34" width="3.5" height="144" rx="1.75" fill="#C84B31"/>
+
+  <!-- Top eyebrow bar -->
+  <text x="52" y="48" fill="#76808A" font-size="11" letter-spacing="1.8" class="mono">HUANGZIGEN666 · URUMQI · 43.82°N 87.61°E</text>
+  <text x="1152" y="48" fill="#C84B31" font-size="11" font-weight="600" letter-spacing="1.8" text-anchor="end" class="mono">HUANGHAO.INK</text>
+  <line x1="52" y1="64" x2="1152" y2="64" stroke="#E5E2DA" stroke-width="1"/>
+
+  <!-- Main identity -->
+  <text x="52" y="128" fill="#16181D" class="zh">
+    <tspan font-size="46" font-weight="700" letter-spacing="2">黄昊</tspan><tspan dx="16" font-size="34" font-weight="300" letter-spacing="3" fill="#6E7781" class="mono">Rex</tspan>
+  </text>
+  <text x="52" y="166" fill="#57606A" font-size="15.5" letter-spacing="0.3" class="zh">独立构建者与作者 · 本地优先 AI 工具、8 卷免费开源书与教育作品</text>
+
+  <!-- Vertical divider -->
+  <line x1="816" y1="86" x2="816" y2="174" stroke="#E5E2DA" stroke-width="1"/>
+
+  <!-- Right index block -->
+  <text x="844" y="104" fill="#76808A" font-size="11" letter-spacing="1.6" class="mono">TOOLS</text>
+  <text x="1152" y="104" fill="#16181D" font-size="13.5" font-weight="500" text-anchor="end" class="zh">clhub · 余量 · 问源</text>
+
+  <text x="844" y="136" fill="#76808A" font-size="11" letter-spacing="1.6" class="mono">BOOKS</text>
+  <text x="1152" y="136" fill="#16181D" font-size="13.5" font-weight="500" text-anchor="end" class="zh">8 卷免费在线阅读</text>
+
+  <text x="844" y="168" fill="#76808A" font-size="11" letter-spacing="1.6" class="mono">FOCUS</text>
+  <text x="1152" y="168" fill="#16181D" font-size="13.5" font-weight="500" text-anchor="end" class="zh">AI 时代教育 · 人的相对优势</text>
+</svg>
