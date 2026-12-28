@@ -17,7 +17,7 @@
   </p>
 </div>
 
-我是黄昊（Rex），现居乌鲁木齐。独立做本地优先的 AI 工具，写面向学生、家长与实践者的免费开源书，也把升学与学习方法整理成可直接使用的教育作品。
+我是黄昊（Rex），独立做本地优先的 AI 工具，写面向学生、家长与实践者的免费开源书，也把升学与学习方法整理成可直接使用的教育作品。
 
 ### 开源工具与仓库
 
@@ -60,7 +60,7 @@
 <details>
 <summary><b>English</b></summary>
 
-I'm Rex (Huang Hao), an independent builder and author based in Urumqi, China. I build local-first AI tools, write free open books on learning and education choices, and turn study and admissions methods into practical tools for students and families.
+I'm Rex (Huang Hao), an independent builder and author. I build local-first AI tools, write free open books on learning and education choices, and turn study and admissions methods into practical tools for students and families.
 
 - **Open-Source Tools**: [claude-provider-hub (`clhub`)](https://github.com/huanghao-rex/claude-provider-hub) (multi-provider local gateway for Claude Code CLI), [rex-quota](https://github.com/huanghao-rex/rex-quota) (native macOS menu bar AI quota monitor), [wenqu-writing-team](https://github.com/huanghao-rex/wenqu-writing-team) (multi-agent writing specs & pipeline), and [InkFeed](https://www.huanghao.ink/feed/).
 - **Free Open Books (8 Volumes)**: Full text free online at [huanghao.ink/books](https://www.huanghao.ink/books/).
