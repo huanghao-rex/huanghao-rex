@@ -23,9 +23,9 @@
 
 | 项目 | 说明 | 形态 |
 | --- | --- | --- |
-| [**claude-provider-hub (`clhub`)**](https://github.com/huangzigen666/claude-provider-hub) | Claude Code CLI 的本地多供应商路由与网关，支持 AGY、Codex / ChatGPT、DeepSeek、Grok、智谱 GLM、通义千问 Qwen、Kimi、MiMo、MiniMax 与本地 Ollama（[介绍页](https://www.huanghao.ink/tools/clhub/)） | Python · MIT |
-| [**余量 AI Quota Monitor (`rex-quota`)**](https://github.com/huangzigen666/rex-quota) | 原生 macOS 菜单栏 AI 额度与余额看板，支持 ChatGPT (Codex)、Antigravity、Claude、Grok Bot 与 DeepSeek（[介绍页](https://www.huanghao.ink/tools/quota/)） | Swift · macOS |
-| [**问渠写作专家团 (`wenqu-writing-team`)**](https://github.com/huangzigen666/wenqu-writing-team) | 9 位写作专家与 1 条数据管线的工作规范、排版规则和调用方式 | Python · Docs |
+| [**claude-provider-hub (`clhub`)**](https://github.com/huanghao-rex/claude-provider-hub) | Claude Code CLI 的本地多供应商路由与网关，支持 AGY、Codex / ChatGPT、DeepSeek、Grok、智谱 GLM、通义千问 Qwen、Kimi、MiMo、MiniMax 与本地 Ollama（[介绍页](https://www.huanghao.ink/tools/clhub/)） | Python · MIT |
+| [**余量 AI Quota Monitor (`rex-quota`)**](https://github.com/huanghao-rex/rex-quota) | 原生 macOS 菜单栏 AI 额度与余额看板，支持 ChatGPT (Codex)、Antigravity、Claude、Grok Bot 与 DeepSeek（[介绍页](https://www.huanghao.ink/tools/quota/)） | Swift · macOS |
+| [**问渠写作专家团 (`wenqu-writing-team`)**](https://github.com/huanghao-rex/wenqu-writing-team) | 9 位写作专家与 1 条数据管线的工作规范、排版规则和调用方式 | Python · Docs |
 | [**问源 InkFeed**](https://www.huanghao.ink/feed/) | 手机与电脑网页直开的每日精选读卡，公开样卡免登录试刷 | Web |
 
 ### 免费开源书（8 卷）
@@ -62,7 +62,7 @@
 
 I'm Rex (Huang Hao), an independent builder and author based in Urumqi, China. I build local-first AI tools, write free open books on learning and education choices, and turn study and admissions methods into practical tools for students and families.
 
-- **Open-Source Tools**: [claude-provider-hub (`clhub`)](https://github.com/huangzigen666/claude-provider-hub) (multi-provider local gateway for Claude Code CLI), [rex-quota](https://github.com/huangzigen666/rex-quota) (native macOS menu bar AI quota monitor), [wenqu-writing-team](https://github.com/huangzigen666/wenqu-writing-team) (multi-agent writing specs & pipeline), and [InkFeed](https://www.huanghao.ink/feed/).
+- **Open-Source Tools**: [claude-provider-hub (`clhub`)](https://github.com/huanghao-rex/claude-provider-hub) (multi-provider local gateway for Claude Code CLI), [rex-quota](https://github.com/huanghao-rex/rex-quota) (native macOS menu bar AI quota monitor), [wenqu-writing-team](https://github.com/huanghao-rex/wenqu-writing-team) (multi-agent writing specs & pipeline), and [InkFeed](https://www.huanghao.ink/feed/).
 - **Free Open Books (8 Volumes)**: Full text free online at [huanghao.ink/books](https://www.huanghao.ink/books/).
 - **Education Systems**: Wenfen / Wenlu / Longmen skills & bespoke A5 college survival manuals at [huanghao.ink/projects](https://www.huanghao.ink/projects/).
 - **Premise**: AI reshapes education more fundamentally than coding. As tools improve rapidly, the real differentiator is not prompt tricks or tool wrappers, but domain craft, judgment, and steadily raising one's bar for real work.
