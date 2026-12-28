@@ -42,7 +42,7 @@
   <line x1="28" y1="46" x2="1172" y2="46" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
   <text x="36" y="30" fill="#8B93A3" font-size="11" letter-spacing="2" class="mono">GITHUB // HUANGZIGEN666 · ARCHIVE.V2</text>
   <circle class="beacon" cx="950" cy="26" r="4" fill="#E63B2E"/>
-  <text x="964" y="30" fill="#D4D9E2" font-size="11" letter-spacing="1.6" class="mono">43.82°N 87.61°E · URUMQI</text>
+  <text x="964" y="30" fill="#D4D9E2" font-size="11" letter-spacing="1.6" class="mono">INDEPENDENT BUILDER · 2026</text>
 
   <!-- Vermilion Monolith Pillar (Direction 3 Signature) -->
   <rect x="698" y="46" width="54" height="236" fill="#E63B2E"/>
@@ -59,8 +59,8 @@
 
   <!-- Right Precision Spec Panel -->
   <line x1="784" y1="88" x2="1152" y2="88" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
-  <text x="784" y="114" fill="#8B93A3" font-size="11" letter-spacing="1.8" class="mono">COORDINATES</text>
-  <text x="1152" y="114" fill="#ECEFF4" font-size="12" text-anchor="end" class="zh">乌鲁木齐 · 中国</text>
+  <text x="784" y="114" fill="#8B93A3" font-size="11" letter-spacing="1.8" class="mono">FOCUS</text>
+  <text x="1152" y="114" fill="#ECEFF4" font-size="12" text-anchor="end" class="zh">AI 教育 · 开源工具</text>
 
   <line x1="784" y1="132" x2="1152" y2="132" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
   <text x="784" y="158" fill="#8B93A3" font-size="11" letter-spacing="1.8" class="mono">OPEN ARCHIVE</text>
